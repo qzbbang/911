@@ -1,0 +1,72 @@
+{
+  "timezone": "Asia/Shanghai",
+  "database": {
+    "path": "data/personal_butler.sqlite3"
+  },
+  "knowledge": {
+    "learning_notes_dir": "data/inbox/learning_notes",
+    "finance_records_dir": "data/inbox/finance_records",
+    "schedule_records_dir": "data/inbox/schedule_records",
+    "processed_dir": "data/processed"
+  },
+  "news": {
+    "enabled": true,
+    "lookback_hours": 36,
+    "fallback_to_latest": true,
+    "fallback_max_age_days": 7,
+    "max_items": 12,
+    "report_dir": "data/reports",
+    "sources": [
+      {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml"
+      },
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/technology/ai/rss/"
+      },
+      {
+        "name": "Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/feed/"
+      }
+    ]
+  },
+  "push": {
+    "enabled": false,
+    "channels": {
+      "wecom": {
+        "enabled": false,
+        "webhook_env": "WECOM_BOT_WEBHOOK"
+      },
+      "server_chan": {
+        "enabled": false,
+        "sendkey_env": "SERVER_CHAN_SENDKEY"
+      }
+    }
+  },
+  "prompts": {
+    "template_dir": "prompts/templates"
+  },
+  "mobile": {
+    "host": "0.0.0.0",
+    "port": 8765,
+    "access_token_env": "MOBILE_ACCESS_TOKEN"
+  },
+  "llm": {
+    "enabled": false,
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "model": "deepseek-v4-flash",
+    "temperature": 0.2,
+    "max_tokens": 1600,
+    "thinking": {
+      "type": "disabled"
+    },
+    "include_runtime_context": true
+  },
+  "automation": {
+    "daily_run_time": "08:30",
+    "task_name_daily": "PersonalButlerDailyAI",
+    "task_name_logon": "PersonalButlerLogon"
+  }
+}

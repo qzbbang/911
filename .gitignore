@@ -1,0 +1,23 @@
+﻿.env
+**/.env
+开源项目参考/khoj/.env
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+config/settings.json
+data/personal_butler.sqlite3
+data/personal_butler.sqlite3-*
+logs/*.log
+data/reports/*.md
+
+# 本地导入/生成的个人资料，不上传到 GitHub
+data/analysis_extract/
+data/generated_resume/
+data/inbox/**
+!data/inbox/**/
+!data/inbox/**/.gitkeep
+
+# 外部参考项目源码，不随本仓库上传
+开源项目参考/khoj/
